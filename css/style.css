@@ -237,7 +237,7 @@ input:focus, select:focus {
     border: 1px solid var(--line);
 
 }
-=======
+
 * {
     box-sizing: border-box;
 }
@@ -763,4 +763,5 @@ select:focus {
     }
 
 >>>>>>> ab029318ff6279dea1782167bf6a81ecd00a26cc
+}
 }
