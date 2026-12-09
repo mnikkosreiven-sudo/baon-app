@@ -3,7 +3,8 @@
 /** Format a number as Philippine peso, e.g. "₱1,250.00". */
 export function peso(n) {
   return new Intl.NumberFormat('en-PH', {
-    style: 'currency', currency: 'PHP',
+    style: 'currency',
+    currency: 'PHP',
   }).format(n);
 }
 
